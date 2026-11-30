@@ -115,6 +115,14 @@
             font-size: 1.75rem; font-weight: 700; margin: 2.5rem 0 1rem;
             color: var(--light);
         }
+        .content-section a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            }
+        .content-section a: hover {
+            text-decoration: underline;
+            }
         .content-section h2:first-child { margin-top: 0; }
         .content-section p { color: var(--gray); margin-bottom: 1.25rem; line-height: 1.8; }
         .content-section ul { margin-left: 1.5rem; margin-bottom: 1.5rem; color: var(--gray); }
@@ -324,12 +332,16 @@
     <section class="content-section">
         <div class="metrics-grid">
             <div class="metric-card">
-                <div class="value">100</div>
+                <div class="value">20 → 100</div>
                 <div class="label">Weekly Outreach Messages</div>
             </div>
             <div class="metric-card">
+                <div class="value">254</div>
+                <div class="label">Responses</div>
+            </div>
+            <div class="metric-card">
                 <div class="value">175</div>
-                <div class="label">Qualified Leads</div>
+                <div class="label">Active Conversations</div>
             </div>
             <div class="metric-card">
                 <div class="value">3</div>
@@ -341,10 +353,10 @@
     <!-- Workflow Image -->
     <section class="content-section" style="padding-top: 0;">
         <div class="dashboard-image">
-            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=600&fit=crop" alt="Team coordinating an outreach workflow">
+            <img src="outreach-tracker.png" alt="Prospect tracker showing each prospect's status from connection request to booked call">
             <div class="dashboard-image-caption">
                 <i class="fas fa-diagram-project" style="margin-right: 0.5rem; color: var(--accent);"></i>
-                Outreach tracking, follow-up coordination, and documented handoff
+                Prospect tracker: status from connection request to booked call (names hidden)
             </div>
         </div>
     </section>
@@ -382,7 +394,7 @@
                 <div class="step-number">4</div>
                 <div class="step-content">
                     <h4>Made Follow-Up Visible</h4>
-                    <p>Structured the tracker so it was always clear who had replied, who had gone quiet, and who needed a next step, so prospects who didn't reply were followed up instead of forgotten.</p>
+                    <p>Structured the tracker so it was always clear who had replied, who had gone quiet, and who needed a next step, so prospects who didn't reply were followed up instead of forgotten. I also tracked which conversations were still active, so the team could see the pipeline waiting to convert.</p>
                 </div>
             </div>
             <div class="process-step">
@@ -396,17 +408,17 @@
 
         <h2>Results During the Tracking Period</h2>
         <ul>
-            <li><strong>Outreach volume increased:</strong> over the one month I tracked, weekly messages to people who had accepted a connection increased from about 20 to 100.</li>
-            <li><strong>254 responses received</strong> from that outreach, and <strong>175 of them were qualified leads.</strong></li>
-            <li><strong>3 discovery calls were booked</strong> that month.</li>
+            <li><strong>Outreach volume increased:</strong> weekly messages to accepted connections rose from about 20 to 100, with 430 messages tracked over the month.</li>
+            <li><strong>254 responses received</strong> from that outreach, and <strong>175 of those prospects were still in active conversation</strong> by the end of the tracking month.</li>
+            <li><strong>3 discovery calls were booked</strong> from these conversations during the month, while the rest were still being followed up.</li>
             <li><strong>The workflow was documented and handed over</strong> so the team had a repeatable reference for outreach and follow-up.</li>
         </ul>
 
         <h2>What I Learned</h2>
-        <p>Volume wasn't the problem. Without tracking and clear follow-up, more messages would only have produced more noise and no way to see what was working, so the structure had to come before the scale. Documenting the workflow also meant the process no longer depended on individual memory and could be handed over cleanly. And I learned to let the tool follow the question: I started in Notion and moved to Excel once I needed to analyze the data.</p>
+        <p>Volume wasn't the problem. Without tracking and clear follow-up, more messages would only have produced more noise, and the real measure of success was how many conversations stayed open, since discovery calls follow the sales team's own pace. Documenting the workflow also meant the process no longer depended on individual memory and could be handed over cleanly. I let the tool follow the question: I started in Notion and moved to Excel once I needed to analyze the data.</p>
+        <p>I now apply the same order to every workflow I build for clients: <strong>process first, then workflow, then automation.</strong></p>
 
-        <h2>How I Apply This Now</h2>
-        <p>I set up tracking and a clear next step before scaling or automating anything, so it is always visible what is actually working. That is how I approach every workflow and automation I build for clients now: process first, then workflow, then automation.</p>
+        <p>This was one of three systems I built while supporting founders. <a href="project-executive-assistant.html">See the full picture →</a></p>
     </section>
 
     <!-- Tools & Skills -->
